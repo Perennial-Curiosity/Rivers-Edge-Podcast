@@ -21,13 +21,14 @@
     <!-- Episodes go here as <item> elements, newest first. -->
     <item>
       <title>Unexpected Joy Luke 1:41-45</title>
-      <description>When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45.</description>
-      <itunes:summary>When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45.</itunes:summary>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45. Preached by Eric Mock.</description>
+      <itunes:summary>When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45. Preached by Eric Mock.</itunes:summary>
       <link>https://www.youtube.com/watch?v=zp1j0-2dhO0</link>
       <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 10:31:00 -0600</pubDate>
-      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-11-29/2026-11-29-sunday-sermon.mp3" length="32482676" type="audio/mpeg"/>
-      <itunes:duration>45:01</itunes:duration>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-11-29/2026-11-29-sunday-sermon.mp3" length="33299264" type="audio/mpeg"/>
+      <itunes:duration>46:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-11-29.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
