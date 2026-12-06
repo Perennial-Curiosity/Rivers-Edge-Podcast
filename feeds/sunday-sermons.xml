@@ -20,7 +20,7 @@
     </itunes:category>
     <!-- Episodes go here as <item> elements, newest first. -->
     <item>
-      <title>Unexpected Joy Luke 1:41-45</title>
+      <title>Unexpected Joy Luke 1:41-45 - Eric Mock</title>
       <itunes:author>Eric Mock</itunes:author>
       <description>When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45. Preached by Eric Mock.</description>
       <itunes:summary>When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45. Preached by Eric Mock.</itunes:summary>
@@ -30,6 +30,20 @@
       <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-11-29/2026-11-29-sunday-sermon.mp3" length="33299264" type="audio/mpeg"/>
       <itunes:duration>46:09</itunes:duration>
       <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-11-29.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Gladness and Gratitude Psalm 100 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>Psalm 100 calls God's people to worship with gladness and gratitude. This sermon walks through the psalm's call to shout, serve and sing, and shows that thanksgiving rests not on God's gifts but on who he is: the Lord is God, and the Lord is good. Scripture: Psalm 100. Preached by Eric Johnson.</description>
+      <itunes:summary>Psalm 100 calls God's people to worship with gladness and gratitude. This sermon walks through the psalm's call to shout, serve and sing, and shows that thanksgiving rests not on God's gifts but on who he is: the Lord is God, and the Lord is good. Scripture: Psalm 100. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Mv3IyoW8-bY</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-11-22</guid>
+      <pubDate>Sun, 22 Nov 2026 10:28:23 -0600</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-11-22/2026-11-22-sunday-sermon.mp3" length="32374557" type="audio/mpeg"/>
+      <itunes:duration>44:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-11-22.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
