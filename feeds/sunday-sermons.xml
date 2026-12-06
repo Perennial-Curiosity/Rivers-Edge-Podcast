@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>River's Edge Bible Church Sunday Sermons</title>
+    <link>https://youtube.com/@riversedgebiblechurch4815</link>
+    <atom:link href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/feeds/sunday-sermons.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>Sunday sermons from River's Edge Bible Church.</description>
+    <itunes:author>River's Edge Bible Church</itunes:author>
+    <itunes:summary>Sunday sermons from River's Edge Bible Church.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Religion &amp; Spirituality">
+      <itunes:category text="Christianity"/>
+    </itunes:category>
+    <!-- Episodes go here as <item> elements, newest first. -->
+  </channel>
+</rss>
