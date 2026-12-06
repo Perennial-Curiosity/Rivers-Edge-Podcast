@@ -8,6 +8,12 @@
     <description>Full Sunday worship services from River's Edge Bible Church.</description>
     <itunes:author>River's Edge Bible Church</itunes:author>
     <itunes:summary>Full Sunday worship services from River's Edge Bible Church.</itunes:summary>
+    <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/cover.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/cover.jpg</url>
+      <title>River's Edge Bible Church Full Service</title>
+      <link>https://youtube.com/@riversedgebiblechurch4815</link>
+    </image>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Christianity"/>
