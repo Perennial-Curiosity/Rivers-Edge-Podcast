@@ -20,6 +20,20 @@
     </itunes:category>
     <!-- Episodes go here as <item> elements, newest first. -->
     <item>
+      <title>God Chooses the Overlooked Luke 2:8-20 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on December 6, 2026, including a welcome and reflection on 2 Corinthians 4, a reading of Psalm 96, announcements and a birthday prayer, the Lord's Supper, congregational worship, the sermon, and the closing song and benediction. Sermon: God chose shepherds, the outcasts of their day, to hear the news of Christ's birth first (Luke 2:8-20). It is a call to stop measuring our faith by worldly success and to live as a child of the King. Preached by Eric Mock.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on December 6, 2026, including a welcome and reflection on 2 Corinthians 4, a reading of Psalm 96, announcements and a birthday prayer, the Lord's Supper, congregational worship, the sermon, and the closing song and benediction. Sermon: God chose shepherds, the outcasts of their day, to hear the news of Christ's birth first (Luke 2:8-20). It is a call to stop measuring our faith by worldly success and to live as a child of the King. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=vsaNMVd7Swo</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 10:32:00 -0600</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-12-06/2026-12-06-full-service.mp3" length="84113210" type="audio/mpeg"/>
+      <itunes:duration>1:27:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-12-06.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Unexpected Joy Luke 1:41-45 - Eric Mock</title>
       <itunes:author>Eric Mock</itunes:author>
       <description>The full Sunday worship service from River's Edge Bible Church on November 29, 2026, including the welcome, a reading of Isaiah 9:1-7, announcements, a children's moment, congregational worship, the sermon, and the closing song. Sermon: When Mary greets Elizabeth, Elizabeth is filled with the Holy Spirit and bursts into joy. This Christmas sermon walks through her response: rejoicing in knowing who Jesus is, answering God's greatness with humility ("Who am I?"), and blessing Mary for believing God's word, as a call to find our joy in Christ rather than our circumstances. Scripture: Luke 1:41-45. Preached by Eric Mock.</description>
