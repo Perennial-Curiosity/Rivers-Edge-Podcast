@@ -83,5 +83,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-22-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-22-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>When Things Get Harder Exodus 5 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>In Exodus 5, Moses and Aaron tell Pharaoh "Let my people go," and Pharaoh answers, "Who is the Lord, that I should obey his voice?" Instead of freedom, the Israelites get harder labor, bricks without straw, and they turn to Pharaoh, curse their leaders, and Moses questions God. Preaching through the chapter, Eric Johnson asks what we will do when things get harder, and shows that God told his people in advance that trials would come, so we can trust him in them and stand on Christ, the solid rock, who has overcome the world. Scripture: Exodus 5. Preached by Eric Johnson.</description>
+      <itunes:summary>In Exodus 5, Moses and Aaron tell Pharaoh "Let my people go," and Pharaoh answers, "Who is the Lord, that I should obey his voice?" Instead of freedom, the Israelites get harder labor, bricks without straw, and they turn to Pharaoh, curse their leaders, and Moses questions God. Preaching through the chapter, Eric Johnson asks what we will do when things get harder, and shows that God told his people in advance that trials would come, so we can trust him in them and stand on Christ, the solid rock, who has overcome the world. Scripture: Exodus 5. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Tu6_5xwtpMc</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-11-08</guid>
+      <pubDate>Sun, 08 Nov 2026 10:31:02 -0600</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-11-08/2026-11-08-sunday-sermon.mp3" length="35745406" type="audio/mpeg"/>
+      <itunes:duration>49:39</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-11-08.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-08-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-08-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
