@@ -115,5 +115,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-25-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-25-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Zealous Service Romans 12:11 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on October 11, 2026, including the opening song "Lift High the Name of Jesus" and prayer, a gospel reflection on 1 Peter 3:18 and the danger of moralism in preaching, announcements from Eric Johnson, a reading of Psalm 100, worship songs, a reading from Psalm 119, the sermon, and the closing songs with prayer. Sermon: God doesn't just want our good deeds; he wants them done with all our heart, soul, strength and mind. Preaching on Romans 12:11 ("Do not be slothful in zeal, be fervent in spirit, serve the Lord"), Eric Johnson shows that Christian zeal is a flame ignited by God's Spirit in our spirit, warns from the lukewarm church of Laodicea in Revelation 3, and asks what it means to serve the living God out of love for Christ rather than appetite, obligation or the opinions of others. Scripture: Romans 12:9-11; Revelation 3:14-22. Preached by Eric Johnson.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on October 11, 2026, including the opening song "Lift High the Name of Jesus" and prayer, a gospel reflection on 1 Peter 3:18 and the danger of moralism in preaching, announcements from Eric Johnson, a reading of Psalm 100, worship songs, a reading from Psalm 119, the sermon, and the closing songs with prayer. Sermon: God doesn't just want our good deeds; he wants them done with all our heart, soul, strength and mind. Preaching on Romans 12:11 ("Do not be slothful in zeal, be fervent in spirit, serve the Lord"), Eric Johnson shows that Christian zeal is a flame ignited by God's Spirit in our spirit, warns from the lukewarm church of Laodicea in Revelation 3, and asks what it means to serve the living God out of love for Christ rather than appetite, obligation or the opinions of others. Scripture: Romans 12:9-11; Revelation 3:14-22. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=D5TE9sOyPAM</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-10-11</guid>
+      <pubDate>Sun, 11 Oct 2026 10:31:51 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-10-11/2026-10-11-full-service.mp3" length="81927698" type="audio/mpeg"/>
+      <itunes:duration>1:25:20</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-10-11.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-11-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-11-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
