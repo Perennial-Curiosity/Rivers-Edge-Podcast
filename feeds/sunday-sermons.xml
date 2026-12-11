@@ -99,5 +99,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-08-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-08-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Outside the Camp Exodus 3:16-4:17 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>God tells Moses to go back to Egypt with good news for his suffering people, and Moses answers with excuse after excuse: Who am I? What if they do not believe me? I am not a good speaker. Preaching through Exodus 3:16-4:17, Eric Mock shows that Moses was content in his forty years of safety, and that God calls his people, like Moses and the disciples in Luke 9, to step outside the camp (Hebrews 13:13). God takes the least of us for his glory: the question is not your ability but your availability. Scripture: Exodus 3:16-4:17. Preached by Eric Mock.</description>
+      <itunes:summary>God tells Moses to go back to Egypt with good news for his suffering people, and Moses answers with excuse after excuse: Who am I? What if they do not believe me? I am not a good speaker. Preaching through Exodus 3:16-4:17, Eric Mock shows that Moses was content in his forty years of safety, and that God calls his people, like Moses and the disciples in Luke 9, to step outside the camp (Hebrews 13:13). God takes the least of us for his glory: the question is not your ability but your availability. Scripture: Exodus 3:16-4:17. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=oUmEQzY6pAw</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-10-25</guid>
+      <pubDate>Sun, 25 Oct 2026 10:30:49 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-10-25/2026-10-25-sunday-sermon.mp3" length="38172909" type="audio/mpeg"/>
+      <itunes:duration>53:01</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-10-25.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-25-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-25-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
