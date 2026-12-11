@@ -99,5 +99,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-08-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-11-08-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Outside the Camp Exodus 3:16-4:17 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on October 25, 2026, sung a cappella that morning, including a welcome from Eric Mock back from his travels, the hymn "All Hail the Power of Jesus' Name," a reflection on Hebrews 13:12-13, announcements, a reading of Psalm 95, "My Hope Is Built on Nothing Less," the sermon, and the closing hymn "Take My Life and Let It Be" with prayer. Sermon: God tells Moses to go back to Egypt with good news for his suffering people, and Moses answers with excuse after excuse: Who am I? What if they do not believe me? I am not a good speaker. Preaching through Exodus 3:16-4:17, Eric Mock shows that Moses was content in his forty years of safety, and that God calls his people, like Moses and the disciples in Luke 9, to step outside the camp (Hebrews 13:13). God takes the least of us for his glory: the question is not your ability but your availability. Scripture: Exodus 3:16-4:17. Preached by Eric Mock.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on October 25, 2026, sung a cappella that morning, including a welcome from Eric Mock back from his travels, the hymn "All Hail the Power of Jesus' Name," a reflection on Hebrews 13:12-13, announcements, a reading of Psalm 95, "My Hope Is Built on Nothing Less," the sermon, and the closing hymn "Take My Life and Let It Be" with prayer. Sermon: God tells Moses to go back to Egypt with good news for his suffering people, and Moses answers with excuse after excuse: Who am I? What if they do not believe me? I am not a good speaker. Preaching through Exodus 3:16-4:17, Eric Mock shows that Moses was content in his forty years of safety, and that God calls his people, like Moses and the disciples in Luke 9, to step outside the camp (Hebrews 13:13). God takes the least of us for his glory: the question is not your ability but your availability. Scripture: Exodus 3:16-4:17. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=oUmEQzY6pAw</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-10-25</guid>
+      <pubDate>Sun, 25 Oct 2026 10:30:49 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-10-25/2026-10-25-full-service.mp3" length="66581489" type="audio/mpeg"/>
+      <itunes:duration>1:09:21</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-10-25.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-25-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-25-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
