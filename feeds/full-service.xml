@@ -147,5 +147,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-11-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-11-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Love and Honor Romans 12:10 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on October 4, 2026, including opening worship, a gospel reflection on 1 Peter 1:22-25, announcements and prayer requests, a reading of Psalm 135, worship songs, a reading from Psalm 119, the sermon, and a closing song and prayer. Sermon: Genuine love shows itself in honor. Picking up Romans 12:10 ("Love one another with brotherly affection. Outdo one another in showing honor") after Romans 12:9, Eric Johnson shows that Christians love and honor others because Christ first loved and honored us, because it is who we are in Jesus, and because it commends the gospel to the world (John 13:35, Colossians 3:12). Love is a growing thing, and the good news is for imperfect lovers. Scripture: Romans 12:9-10; 1 Peter 1:22-25. Preached by Eric Johnson.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on October 4, 2026, including opening worship, a gospel reflection on 1 Peter 1:22-25, announcements and prayer requests, a reading of Psalm 135, worship songs, a reading from Psalm 119, the sermon, and a closing song and prayer. Sermon: Genuine love shows itself in honor. Picking up Romans 12:10 ("Love one another with brotherly affection. Outdo one another in showing honor") after Romans 12:9, Eric Johnson shows that Christians love and honor others because Christ first loved and honored us, because it is who we are in Jesus, and because it commends the gospel to the world (John 13:35, Colossians 3:12). Love is a growing thing, and the good news is for imperfect lovers. Scripture: Romans 12:9-10; 1 Peter 1:22-25. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Ez2rJiCSq1E</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-10-04</guid>
+      <pubDate>Sun, 04 Oct 2026 10:30:47 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-10-04/2026-10-04-full-service.mp3" length="64818956" type="audio/mpeg"/>
+      <itunes:duration>1:07:31</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-10-04.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
