@@ -179,5 +179,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-27-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-27-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Hope Fueled by Promise Luke 21:7-11 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on September 20, 2026, including opening worship, a welcome and reflection on hope (caterpillars and butterflies), announcements and a birthday prayer, a reading of Psalm 145, worship songs, the sermon, and a closing song and prayer. Sermon: The best is yet to come. Pausing the Exodus series, Eric Mock walks through Jesus' words in Luke 21:7-11 about wars, earthquakes and the signs of the end, and shows from 1 and 2 Thessalonians, Daniel and the rest of Scripture that believers are not destined for wrath (1 Thessalonians 5:9). Hope fueled by God's promise lets us live with joy in a hostile, broken world, and it gives us urgency to share the hope of Jesus with everyone who needs to hear it. Scripture: Luke 21:7-11; 1 Thessalonians 4:16-18, 5:9; 2 Thessalonians 2:3-4; Daniel 9:24-27; 1 Corinthians 15:51-52. Preached by Eric Mock.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on September 20, 2026, including opening worship, a welcome and reflection on hope (caterpillars and butterflies), announcements and a birthday prayer, a reading of Psalm 145, worship songs, the sermon, and a closing song and prayer. Sermon: The best is yet to come. Pausing the Exodus series, Eric Mock walks through Jesus' words in Luke 21:7-11 about wars, earthquakes and the signs of the end, and shows from 1 and 2 Thessalonians, Daniel and the rest of Scripture that believers are not destined for wrath (1 Thessalonians 5:9). Hope fueled by God's promise lets us live with joy in a hostile, broken world, and it gives us urgency to share the hope of Jesus with everyone who needs to hear it. Scripture: Luke 21:7-11; 1 Thessalonians 4:16-18, 5:9; 2 Thessalonians 2:3-4; Daniel 9:24-27; 1 Corinthians 15:51-52. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=GLN3weqBVx4</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-09-20</guid>
+      <pubDate>Sun, 20 Sep 2026 10:34:57 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-09-20/2026-09-20-full-service.mp3" length="76549818" type="audio/mpeg"/>
+      <itunes:duration>1:19:44</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-09-20.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-20-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-20-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
