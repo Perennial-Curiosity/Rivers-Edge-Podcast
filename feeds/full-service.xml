@@ -211,5 +211,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-13-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-13-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Faithful Exodus 2:1-10 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on September 6, 2026, including opening worship, a short Scripture introduction from Hebrews 13, announcements and a prayer for a little boy, a reading of Psalm 90, worship songs, a reading of Psalm 119:121-128 and prayer, the sermon, and a closing hymn, prayer and encouragement. Sermon: Be faithful. Eric Mock preaches Exodus 2:1-10, the birth of Moses, and shows what faith looks like when life is hard: the midwives, Moses' parents, his sister Miriam, and Pharaoh's daughter all acted in faith when obeying God meant defying Pharaoh. The first point is being faithful to obey God before all others, and the second is that our faith is fueled by God's promise, including the promise of a heavenly home, so we can live outside the camp and walk by faith and not by sight. Scripture: Exodus 2:1-10; Hebrews 11:23-26; Hebrews 13:12-14; Genesis 15:13-14; 1 Samuel 1-2. Preached by Eric Mock.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on September 6, 2026, including opening worship, a short Scripture introduction from Hebrews 13, announcements and a prayer for a little boy, a reading of Psalm 90, worship songs, a reading of Psalm 119:121-128 and prayer, the sermon, and a closing hymn, prayer and encouragement. Sermon: Be faithful. Eric Mock preaches Exodus 2:1-10, the birth of Moses, and shows what faith looks like when life is hard: the midwives, Moses' parents, his sister Miriam, and Pharaoh's daughter all acted in faith when obeying God meant defying Pharaoh. The first point is being faithful to obey God before all others, and the second is that our faith is fueled by God's promise, including the promise of a heavenly home, so we can live outside the camp and walk by faith and not by sight. Scripture: Exodus 2:1-10; Hebrews 11:23-26; Hebrews 13:12-14; Genesis 15:13-14; 1 Samuel 1-2. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=FIjygGXykP8</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-09-06</guid>
+      <pubDate>Sun, 06 Sep 2026 10:30:02 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-09-06/2026-09-06-full-service.mp3" length="76429851" type="audio/mpeg"/>
+      <itunes:duration>1:19:37</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-09-06.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-06-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-06-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
