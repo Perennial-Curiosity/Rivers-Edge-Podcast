@@ -163,5 +163,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Our Great God and Our Frail Humanity Exodus 3:1-15 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on September 27, 2026, including the opening hymn "Holy, Holy, Holy," a welcome and a short reflection on Luke 24, announcements and birthday prayer, a reading of 1 Chronicles 29, worship songs, a reading of Psalm 119, the sermon, and a closing hymn and prayer. Sermon: God calls the least likely people, and he is enough. Opening the book of Exodus at the burning bush (Exodus 3:1-15), Eric Mock shows Moses, an 80-year-old shepherd at the end of himself, meeting the God who is holy, who calls him by name, who promises "I will be with you," and who reveals his name, "I AM WHO I AM." Tying the passage to Jesus' commission to be his witnesses (Luke 24:44-49, Acts 1:8), he challenges us not to dwell on our frail humanity but to say "here am I" to our great God, who walks with us through the fire. Scripture: Exodus 3:1-15; Luke 24:44-49; Genesis 22; Isaiah 6; Jeremiah 1; Hebrews 13:12-15. Preached by Eric Mock.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on September 27, 2026, including the opening hymn "Holy, Holy, Holy," a welcome and a short reflection on Luke 24, announcements and birthday prayer, a reading of 1 Chronicles 29, worship songs, a reading of Psalm 119, the sermon, and a closing hymn and prayer. Sermon: God calls the least likely people, and he is enough. Opening the book of Exodus at the burning bush (Exodus 3:1-15), Eric Mock shows Moses, an 80-year-old shepherd at the end of himself, meeting the God who is holy, who calls him by name, who promises "I will be with you," and who reveals his name, "I AM WHO I AM." Tying the passage to Jesus' commission to be his witnesses (Luke 24:44-49, Acts 1:8), he challenges us not to dwell on our frail humanity but to say "here am I" to our great God, who walks with us through the fire. Scripture: Exodus 3:1-15; Luke 24:44-49; Genesis 22; Isaiah 6; Jeremiah 1; Hebrews 13:12-15. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Pa181_9TAC0</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-09-27</guid>
+      <pubDate>Sun, 27 Sep 2026 10:31:02 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-09-27/2026-09-27-full-service.mp3" length="81319583" type="audio/mpeg"/>
+      <itunes:duration>1:24:42</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-09-27.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-27-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-27-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
