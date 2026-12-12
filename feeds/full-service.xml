@@ -259,5 +259,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-23-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-23-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>The Joy of the Ascension Luke 24:49-53 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on August 16, 2026, including opening worship, an introduction to the ascension from Acts 1, birthday and anniversary prayers, a reading of Psalm 68:32-35, worship songs, a reading of Psalm 119:97 and prayer, the sermon, and a closing song with prayer. Sermon: The joy of the ascension. Eric Johnson preaches Luke 24:49-53, the final verses of Luke's Gospel, asking why the disciples worshiped Jesus and returned to Jerusalem with great joy when he ascended. He gives four implications of the ascension: Jesus's glory takes on new dimensions, our life is hidden with Christ on high, the church has been empowered by the Spirit for ministry, and Jesus intercedes for us. The right response is worship and witness, not stargazing, as we wait actively for Christ's return. Scripture: Luke 24:49-53; Acts 1:1-11; Leviticus 9:22-24; Numbers 6:22-27; John 17:4-5; Philippians 2:6-9; Colossians 3:1-4; Acts 1:4-8; Ephesians 4:7-10; Hebrews 7:23-25; Romans 8:33-34; Psalm 68:32-35; Psalm 119:97. Preached by Eric Johnson.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on August 16, 2026, including opening worship, an introduction to the ascension from Acts 1, birthday and anniversary prayers, a reading of Psalm 68:32-35, worship songs, a reading of Psalm 119:97 and prayer, the sermon, and a closing song with prayer. Sermon: The joy of the ascension. Eric Johnson preaches Luke 24:49-53, the final verses of Luke's Gospel, asking why the disciples worshiped Jesus and returned to Jerusalem with great joy when he ascended. He gives four implications of the ascension: Jesus's glory takes on new dimensions, our life is hidden with Christ on high, the church has been empowered by the Spirit for ministry, and Jesus intercedes for us. The right response is worship and witness, not stargazing, as we wait actively for Christ's return. Scripture: Luke 24:49-53; Acts 1:1-11; Leviticus 9:22-24; Numbers 6:22-27; John 17:4-5; Philippians 2:6-9; Colossians 3:1-4; Acts 1:4-8; Ephesians 4:7-10; Hebrews 7:23-25; Romans 8:33-34; Psalm 68:32-35; Psalm 119:97. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=noNv7MHfiDM</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-08-16</guid>
+      <pubDate>Sun, 16 Aug 2026 10:30:04 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-08-16/2026-08-16-full-service.mp3" length="80599434" type="audio/mpeg"/>
+      <itunes:duration>1:23:57</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-08-16.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-16-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-16-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
