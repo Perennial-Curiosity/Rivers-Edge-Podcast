@@ -147,5 +147,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-11-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-11-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Love and Honor Romans 12:10 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>Genuine love shows itself in honor. Picking up Romans 12:10 ("Love one another with brotherly affection. Outdo one another in showing honor") after Romans 12:9, Eric Johnson shows that Christians love and honor others because Christ first loved and honored us, because it is who we are in Jesus, and because it commends the gospel to the world (John 13:35, Colossians 3:12). Love is a growing thing, and the good news is for imperfect lovers. Scripture: Romans 12:9-10; 1 Peter 1:22-25. Preached by Eric Johnson.</description>
+      <itunes:summary>Genuine love shows itself in honor. Picking up Romans 12:10 ("Love one another with brotherly affection. Outdo one another in showing honor") after Romans 12:9, Eric Johnson shows that Christians love and honor others because Christ first loved and honored us, because it is who we are in Jesus, and because it commends the gospel to the world (John 13:35, Colossians 3:12). Love is a growing thing, and the good news is for imperfect lovers. Scripture: Romans 12:9-10; 1 Peter 1:22-25. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Ez2rJiCSq1E</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-10-04</guid>
+      <pubDate>Sun, 04 Oct 2026 10:30:47 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-10-04/2026-10-04-sunday-sermon.mp3" length="29110509" type="audio/mpeg"/>
+      <itunes:duration>40:26</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-10-04.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
