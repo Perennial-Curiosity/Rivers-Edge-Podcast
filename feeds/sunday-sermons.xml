@@ -195,5 +195,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-20-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-20-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>The Half-Baked Man and the God Who Knew Exodus 2:11-25 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>Moses was a prince of Egypt with a half-baked plan. Eric Johnson walks through Exodus 2:11-25: Moses is educated and outfitted in Pharaoh's house, takes matters into his own hands by killing an Egyptian, and flees to forty years of wilderness training in Midian, where God teaches him faithfulness in small things and brings him to the end of himself. Through it all, the God who knew hears the groaning of his people, remembers his covenant, sees their affliction, and knows, and he still does, pointing us to Jesus, the true and better deliverer. Scripture: Exodus 2:11-25; Hebrews 11:23-27; Acts 7:22-30. Preached by Eric Johnson.</description>
+      <itunes:summary>Moses was a prince of Egypt with a half-baked plan. Eric Johnson walks through Exodus 2:11-25: Moses is educated and outfitted in Pharaoh's house, takes matters into his own hands by killing an Egyptian, and flees to forty years of wilderness training in Midian, where God teaches him faithfulness in small things and brings him to the end of himself. Through it all, the God who knew hears the groaning of his people, remembers his covenant, sees their affliction, and knows, and he still does, pointing us to Jesus, the true and better deliverer. Scripture: Exodus 2:11-25; Hebrews 11:23-27; Acts 7:22-30. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=vJniCDlLdSo</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-09-13</guid>
+      <pubDate>Sun, 13 Sep 2026 10:30:53 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-09-13/2026-09-13-sunday-sermon.mp3" length="35891820" type="audio/mpeg"/>
+      <itunes:duration>49:51</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-09-13.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-13-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-13-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
