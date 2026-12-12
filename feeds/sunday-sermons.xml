@@ -243,5 +243,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-30-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-30-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Safety in the Same Things Philippians 3:1-19 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>Safety in the same things. Eric Johnson preaches Philippians 3, where Paul says that writing the same things again is no trouble to him and is a safeguard for the church. Against a hunger for something new, he shows why God's unchanging Word guards us from two threats Paul names, legalism (verses 2-11) and licentiousness (verses 18-19), and why rejoicing in the Lord, knowing and delighting in Christ above all, is the gospel safeguard. He closes with God-given pathways of remembering: the church, the Lord's Supper, singing, and fellowship, and our words to one another. Scripture: Philippians 3:1-19; Galatians 2:21; Colossians 2:6-8; 2 Timothy 3:14-4:4; Psalm 105:1-5; Psalm 119:114; Luke 22:19; 2 Peter 1:12-15. Preached by Eric Johnson.</description>
+      <itunes:summary>Safety in the same things. Eric Johnson preaches Philippians 3, where Paul says that writing the same things again is no trouble to him and is a safeguard for the church. Against a hunger for something new, he shows why God's unchanging Word guards us from two threats Paul names, legalism (verses 2-11) and licentiousness (verses 18-19), and why rejoicing in the Lord, knowing and delighting in Christ above all, is the gospel safeguard. He closes with God-given pathways of remembering: the church, the Lord's Supper, singing, and fellowship, and our words to one another. Scripture: Philippians 3:1-19; Galatians 2:21; Colossians 2:6-8; 2 Timothy 3:14-4:4; Psalm 105:1-5; Psalm 119:114; Luke 22:19; 2 Peter 1:12-15. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=ThVMa1_-4w0</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-08-23</guid>
+      <pubDate>Sun, 23 Aug 2026 10:31:08 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-08-23/2026-08-23-sunday-sermon.mp3" length="34624453" type="audio/mpeg"/>
+      <itunes:duration>48:05</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-08-23.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-23-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-23-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
