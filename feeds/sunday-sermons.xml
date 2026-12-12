@@ -275,5 +275,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-16-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-16-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Believing is Seeing Luke 24:33-48 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>Believing is seeing. Eric Mock preaches Luke 24:33-48, where the risen Jesus appears to his disciples on the evening of the resurrection. We like to say seeing is believing, but God says believing is seeing. Mock shows what Jesus gave them and gives us: a new body, as the resurrected Jesus eats broiled fish and shows his wounds and the promise of our own transformation; new eyes, as he opens their minds to understand the Scriptures; and a new story, as he says, you are witnesses of these things. Living for our best life now is not the gospel hope. The Spirit-given call is to be Christ's ambassadors and tell our story wherever God has placed us. Scripture: Luke 24:33-48; Luke 9:23-24; Matthew 7:21-23; John 20:26-29; 1 John 3:2; 1 Corinthians 15:3-8, 35-44; Philippians 3:20-21; 2 Corinthians 4:6-7; 2 Corinthians 5:17-20; Genesis 22:17-18; Isaiah 2:2-3; Isaiah 45:22; Isaiah 49:6; Micah 4:1-2; Acts 1:8; Matthew 5:14. Preached by Eric Mock.</description>
+      <itunes:summary>Believing is seeing. Eric Mock preaches Luke 24:33-48, where the risen Jesus appears to his disciples on the evening of the resurrection. We like to say seeing is believing, but God says believing is seeing. Mock shows what Jesus gave them and gives us: a new body, as the resurrected Jesus eats broiled fish and shows his wounds and the promise of our own transformation; new eyes, as he opens their minds to understand the Scriptures; and a new story, as he says, you are witnesses of these things. Living for our best life now is not the gospel hope. The Spirit-given call is to be Christ's ambassadors and tell our story wherever God has placed us. Scripture: Luke 24:33-48; Luke 9:23-24; Matthew 7:21-23; John 20:26-29; 1 John 3:2; 1 Corinthians 15:3-8, 35-44; Philippians 3:20-21; 2 Corinthians 4:6-7; 2 Corinthians 5:17-20; Genesis 22:17-18; Isaiah 2:2-3; Isaiah 45:22; Isaiah 49:6; Micah 4:1-2; Acts 1:8; Matthew 5:14. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=4j3pIbIKtt0</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-08-09</guid>
+      <pubDate>Sun, 09 Aug 2026 10:32:18 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-08-09/2026-08-09-sunday-sermon.mp3" length="35902450" type="audio/mpeg"/>
+      <itunes:duration>49:52</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-08-09.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-09-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-09-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
