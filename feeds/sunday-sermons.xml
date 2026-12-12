@@ -163,5 +163,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-10-04-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Our Great God and Our Frail Humanity Exodus 3:1-15 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>God calls the least likely people, and he is enough. Opening the book of Exodus at the burning bush (Exodus 3:1-15), Eric Mock shows Moses, an 80-year-old shepherd at the end of himself, meeting the God who is holy, who calls him by name, who promises "I will be with you," and who reveals his name, "I AM WHO I AM." Tying the passage to Jesus' commission to be his witnesses (Luke 24:44-49, Acts 1:8), he challenges us not to dwell on our frail humanity but to say "here am I" to our great God, who walks with us through the fire. Scripture: Exodus 3:1-15; Luke 24:44-49; Genesis 22; Isaiah 6; Jeremiah 1; Hebrews 13:12-15. Preached by Eric Mock.</description>
+      <itunes:summary>God calls the least likely people, and he is enough. Opening the book of Exodus at the burning bush (Exodus 3:1-15), Eric Mock shows Moses, an 80-year-old shepherd at the end of himself, meeting the God who is holy, who calls him by name, who promises "I will be with you," and who reveals his name, "I AM WHO I AM." Tying the passage to Jesus' commission to be his witnesses (Luke 24:44-49, Acts 1:8), he challenges us not to dwell on our frail humanity but to say "here am I" to our great God, who walks with us through the fire. Scripture: Exodus 3:1-15; Luke 24:44-49; Genesis 22; Isaiah 6; Jeremiah 1; Hebrews 13:12-15. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=Pa181_9TAC0</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-09-27</guid>
+      <pubDate>Sun, 27 Sep 2026 10:31:02 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-09-27/2026-09-27-sunday-sermon.mp3" length="38835287" type="audio/mpeg"/>
+      <itunes:duration>53:56</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-09-27.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-27-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-27-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
