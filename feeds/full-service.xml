@@ -227,5 +227,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-06-full-service.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-09-06-full-service.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>Faith Over Fear Exodus 1 - Eric Mock</title>
+      <itunes:author>Eric Mock</itunes:author>
+      <description>The full Sunday worship service from River's Edge Bible Church on August 30, 2026, including opening worship, announcements and birthday prayer, a reading of Psalm 91, worship songs, communion, a reading of Psalm 119:113-120 and prayer, the sermon, and a closing song with encouragement and prayer. Sermon: Faith over fear. Eric Mock begins the book of Exodus with Exodus 1, opening a new series after returning from ministry in Ukraine. Setting the story against the history of Egypt, the Hyksos, and the 400 years God promised Abraham, he shows three things: God will fulfill his promises (verses 1-7), the world's assault on God's people cannot stop that work (verses 8-14), and God blesses those who fear him rather than men, as the Hebrew midwives did (verses 15-22). Because the promises of God were always kept, we can live with hope and choose faith over fear. Scripture: Exodus 1; Genesis 15:13-14; Genesis 46:2-3; Genesis 50:24; Proverbs 16:6; Daniel 3:16-18; Acts 4:18-20; 1 Peter 4:12-13; John 14:1-4. Preached by Eric Mock.</description>
+      <itunes:summary>The full Sunday worship service from River's Edge Bible Church on August 30, 2026, including opening worship, announcements and birthday prayer, a reading of Psalm 91, worship songs, communion, a reading of Psalm 119:113-120 and prayer, the sermon, and a closing song with encouragement and prayer. Sermon: Faith over fear. Eric Mock begins the book of Exodus with Exodus 1, opening a new series after returning from ministry in Ukraine. Setting the story against the history of Egypt, the Hyksos, and the 400 years God promised Abraham, he shows three things: God will fulfill his promises (verses 1-7), the world's assault on God's people cannot stop that work (verses 8-14), and God blesses those who fear him rather than men, as the Hebrew midwives did (verses 15-22). Because the promises of God were always kept, we can live with hope and choose faith over fear. Scripture: Exodus 1; Genesis 15:13-14; Genesis 46:2-3; Genesis 50:24; Proverbs 16:6; Daniel 3:16-18; Acts 4:18-20; 1 Peter 4:12-13; John 14:1-4. Preached by Eric Mock.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=PvGd7dwtiKk</link>
+      <guid isPermaLink="false">rivers-edge-full-service-2026-08-30</guid>
+      <pubDate>Sun, 30 Aug 2026 10:32:48 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-08-30/2026-08-30-full-service.mp3" length="95757539" type="audio/mpeg"/>
+      <itunes:duration>1:39:45</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-08-30.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-30-full-service.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-08-30-full-service.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
