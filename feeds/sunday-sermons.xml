@@ -355,5 +355,21 @@
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-06-21-sunday-sermon.vtt" type="text/vtt" language="en" />
       <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-06-21-sunday-sermon.srt" type="application/x-subrip" language="en" />
     </item>
+    <item>
+      <title>The Persistent Ministry of a Dying Man - Luke 23:26-31 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>Eric Johnson preaches through Luke 23:26-31 on the persistent ministry of a dying man: even on the road to the cross, Jesus keeps his eyes open and keeps ministering to the people around him. Johnson begins with the pressure of the Jewish leaders on Pilate and the sovereign plan of God behind the crucifixion, then considers Simon of Cyrene, who was pressed into carrying the cross, and what Scripture hints about his family and the church in Cyrene, a call to follow Jesus. He then turns to the mourning daughters of Jerusalem and Jesus' words to them, a call to faith, with four observations: do not confuse sympathy with faith; do not lose sight of your sin; do not take lightly the judgment of God, from Hosea and the fall of Jerusalem to Revelation 6; and Jesus delivers us from the wrath to come. The message closes with a prayer and a word about why the wrath of God belongs in the hymn In Christ Alone. Scripture: Luke 23:26-31; Luke 23:4, 14, 22; Acts 27:20; Acts 4:27-28; John 3:16-17; Mark 15:21; Romans 16:13; Acts 11:19-21; Luke 9:23; Zechariah 9:9; John 1:9-11; Luke 13:34; Luke 19:41-44; Hosea 10:8; Revelation 6:12-17; 1 John 4:9-10; Romans 5:8-9; 1 Thessalonians 1:10; 1 Thessalonians 5:9-10; Isaiah 6:5. Preached by Eric Johnson.</description>
+      <itunes:summary>Eric Johnson preaches through Luke 23:26-31 on the persistent ministry of a dying man: even on the road to the cross, Jesus keeps his eyes open and keeps ministering to the people around him. Johnson begins with the pressure of the Jewish leaders on Pilate and the sovereign plan of God behind the crucifixion, then considers Simon of Cyrene, who was pressed into carrying the cross, and what Scripture hints about his family and the church in Cyrene, a call to follow Jesus. He then turns to the mourning daughters of Jerusalem and Jesus' words to them, a call to faith, with four observations: do not confuse sympathy with faith; do not lose sight of your sin; do not take lightly the judgment of God, from Hosea and the fall of Jerusalem to Revelation 6; and Jesus delivers us from the wrath to come. The message closes with a prayer and a word about why the wrath of God belongs in the hymn In Christ Alone. Scripture: Luke 23:26-31; Luke 23:4, 14, 22; Acts 27:20; Acts 4:27-28; John 3:16-17; Mark 15:21; Romans 16:13; Acts 11:19-21; Luke 9:23; Zechariah 9:9; John 1:9-11; Luke 13:34; Luke 19:41-44; Hosea 10:8; Revelation 6:12-17; 1 John 4:9-10; Romans 5:8-9; 1 Thessalonians 1:10; 1 Thessalonians 5:9-10; Isaiah 6:5. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=6AnNitZwhv4</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-06-14</guid>
+      <pubDate>Sun, 14 Jun 2026 10:30:42 -0500</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-06-14/2026-06-14-sunday-sermon.mp3" length="38918993" type="audio/mpeg"/>
+      <itunes:duration>54:03</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-06-14.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-06-14-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-06-14-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
   </channel>
 </rss>
