@@ -20,6 +20,22 @@
     </itunes:category>
     <!-- Episodes go here as <item> elements, newest first. -->
     <item>
+      <title>Joseph's Glad Submission - Matthew 1:18-25 - Eric Johnson</title>
+      <itunes:author>Eric Johnson</itunes:author>
+      <description>How does a just man respond when the woman he is betrothed to is found to be with child? Preaching from Matthew 1:18-25, Eric Johnson walks through the scandal, the Spirit, the Savior, and Joseph's obedience, showing how Joseph met God's plan with glad submission. It is a reminder that Jesus is fully God and fully man, Emmanuel, God with us. Preached by Eric Johnson.</description>
+      <itunes:summary>How does a just man respond when the woman he is betrothed to is found to be with child? Preaching from Matthew 1:18-25, Eric Johnson walks through the scandal, the Spirit, the Savior, and Joseph's obedience, showing how Joseph met God's plan with glad submission. It is a reminder that Jesus is fully God and fully man, Emmanuel, God with us. Preached by Eric Johnson.</itunes:summary>
+      <link>https://www.youtube.com/watch?v=aUlTfG6ePX4</link>
+      <guid isPermaLink="false">rivers-edge-sunday-sermons-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 10:30:24 -0600</pubDate>
+      <enclosure url="https://github.com/Perennial-Curiosity/Rivers-Edge-Podcast/releases/download/2026-12-13/2026-12-13-sunday-sermon.mp3" length="29780095" type="audio/mpeg"/>
+      <itunes:duration>41:22</itunes:duration>
+      <itunes:image href="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/artwork/episodes/2026-12-13.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-12-13-sunday-sermon.vtt" type="text/vtt" language="en" />
+      <podcast:transcript url="https://raw.githubusercontent.com/Perennial-Curiosity/Rivers-Edge-Podcast/main/transcripts/2026-12-13-sunday-sermon.srt" type="application/x-subrip" language="en" />
+    </item>
+    <item>
       <title>God Chooses the Overlooked - Luke 2:8-20 - Eric Mock</title>
       <itunes:author>Eric Mock</itunes:author>
       <description>Why did God announce the Savior's birth to shepherds, the outcasts of their day? Preaching from Luke 2:8-20, Eric Mock shows that God chooses the broken and overlooked, from David the shepherd boy to the apostles, so that the glory goes to him and not to us. It is a call to stop measuring our faith by worldly success and to live as a child of the King. Preached by Eric Mock.</description>
